@@ -41,7 +41,6 @@
 |---|---|
 | [desktop-server-toolkit](https://github.com/gok8lp/desktop-server-toolkit) | GNOME entegrasyonları, haber akışı ve bakım araçları |
 | [clipline-linux](https://github.com/gok8lp/clipline-linux) | ClipBoardLine'ın Wayland/Hyprland sürümü |
-| [end4-pC](https://github.com/gok8lp/end4-pC) | Hyprland/Caelestia masaüstü kurulumum |
 | [ubuntu-tam-guncelle](https://github.com/gok8lp/ubuntu-tam-guncelle) | apt, snap, flatpak ve firmware güncellemesi tek komutta |
 | [chrome-orta-tik-kaydirma](https://github.com/gok8lp/chrome-orta-tik-kaydirma) | Linux'ta Chrome için orta tuşla kaydırma |
 | [gnome-pip-konum](https://github.com/gok8lp/gnome-pip-konum) | Chrome resim içinde resim penceresi konumunu hatırlar |
@@ -58,7 +57,6 @@
 | [cybersecurity-lab](https://github.com/gok8lp/cybersecurity-lab) | Güvenlik dersleri ve izole laboratuvar · FastAPI + React |
 | [c-process-tree](https://github.com/gok8lp/c-process-tree) | POSIX `fork` ile süreç ağacı |
 | [java-producer-consumer](https://github.com/gok8lp/java-producer-consumer) | Java thread'leriyle üretici/tüketici |
-| [c-calismalarim](https://github.com/gok8lp/c-calismalarim) | C alıştırmaları |
 | [gok8lp.github.io](https://github.com/gok8lp/gok8lp.github.io) | Kişisel web sitesi |
 
 </details>
