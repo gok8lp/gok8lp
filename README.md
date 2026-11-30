@@ -13,6 +13,7 @@
 
 | | |
 |---|---|
+| [duduk-app](https://github.com/gok8lp/duduk-app) | Ankara basketbol hakemleri için atama, fikstür, puan durumu ve ücret takibi (Android + Python arka uç) |
 | [home-server](https://github.com/gok8lp/home-server) | Ev sunucumun arındırılmış yapılandırması: 30+ Docker yığını, yedekleme, izleme, kendini onaran servisler |
 | [home-server-android](https://github.com/gok8lp/home-server-android) | Sunucuyu telefondan izleyen ve yöneten Android uygulaması (Kotlin) |
 | [tailscale-cf-proxy](https://github.com/gok8lp/tailscale-cf-proxy) | UDP'yi kapatan okul/şirket ağlarında Tailscale'i Cloudflare Tunnel üzerinden çalıştırır |
@@ -20,7 +21,6 @@
 | [headset-surround-linux](https://github.com/gok8lp/headset-surround-linux) | Her kulaklık için sanal 7.1 surround ve sinema modu (PipeWire) |
 | [gnome-island](https://github.com/gok8lp/gnome-island) | GNOME Shell 50 için bildirim, medya ve sistem araçlarını tek kapsülde toplayan eklenti |
 
-**Düdük:** Ankara basketbol hakemleri için atama, fikstür, puan durumu ve ücret hesabı yapan Android uygulaması ve Docker arka ucu. Gerçek hakem verisi içerdiği için kaynak kodu gizli.
 
 ## Ev sunucusu · Home server
 
