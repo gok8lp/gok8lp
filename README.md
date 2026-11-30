@@ -1,10 +1,5 @@
 <a href="https://gokalpgoksu.com"><img src="assets/banner.svg" alt="Gökalp Göksu" width="100%"></a>
 
-**Gazi Üniversitesi Elektrik-Elektronik Mühendisliği 3. sınıf öğrencisiyim.** Evde kendi sunucumu işletiyor, Linux ve Android için araçlar geliştiriyorum. TBF lisanslı basketbol hakemiyim.
-**2027 yazı için zorunlu staj yeri arıyorum:** otomasyon, enerji, gömülü sistemler ya da altyapı/DevOps.
-
-*Electrical-electronics engineering student at Gazi University (3rd year). I run a home server and build Linux and Android tools. Looking for a summer 2027 internship.*
-
 <p>
   <img src="https://img.shields.io/badge/Linux-1a1a1d?style=flat-square&logo=linux&logoColor=white" alt="Linux">
   <img src="https://img.shields.io/badge/Docker-1a1a1d?style=flat-square&logo=docker&logoColor=2496ED" alt="Docker">
@@ -13,9 +8,6 @@
   <img src="https://img.shields.io/badge/C-1a1a1d?style=flat-square&logo=c&logoColor=A8B9CC" alt="C">
   <img src="https://img.shields.io/badge/PLC_·_otomasyon-1a1a1d?style=flat-square&logo=siemens&logoColor=009999" alt="PLC">
 </p>
-
-> Projelerimi yapay zekâ araçlarıyla birlikte geliştiriyorum. Ne yapılacağına, mimariye ve sistemin işletimine ben karar veriyorum; kodu yapay zekâyla birlikte yazıp test ediyorum.
-> *I build with AI coding tools: I own the design and operations, and write and test the code together with them.*
 
 ## Öne çıkanlar · Highlights
 
