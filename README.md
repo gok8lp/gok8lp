@@ -14,6 +14,7 @@
 | | |
 |---|---|
 | [duduk-app](https://github.com/gok8lp/duduk-app) | Ankara basketbol hakemleri için atama, fikstür, puan durumu ve ücret takibi (Android + Python arka uç) |
+| [flugel-hyprland](https://github.com/gok8lp/flugel-hyprland) | Arch + Hyprland masaüstüm: Lua ayarları, sıfırdan 7 Quickshell paneli, Dux yamaları |
 | [home-server](https://github.com/gok8lp/home-server) | Ev sunucumun arındırılmış yapılandırması: 30+ Docker yığını, yedekleme, izleme, kendini onaran servisler |
 | [home-server-android](https://github.com/gok8lp/home-server-android) | Sunucuyu telefondan izleyen ve yöneten Android uygulaması (Kotlin) |
 | [tailscale-cf-proxy](https://github.com/gok8lp/tailscale-cf-proxy) | UDP'yi kapatan okul/şirket ağlarında Tailscale'i Cloudflare Tunnel üzerinden çalıştırır |
