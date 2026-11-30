@@ -41,10 +41,6 @@
 |---|---|
 | [desktop-server-toolkit](https://github.com/gok8lp/desktop-server-toolkit) | GNOME entegrasyonları, haber akışı ve bakım araçları |
 | [clipline-linux](https://github.com/gok8lp/clipline-linux) | ClipBoardLine'ın Wayland/Hyprland sürümü |
-| [ubuntu-tam-guncelle](https://github.com/gok8lp/ubuntu-tam-guncelle) | apt, snap, flatpak ve firmware güncellemesi tek komutta |
-| [chrome-orta-tik-kaydirma](https://github.com/gok8lp/chrome-orta-tik-kaydirma) | Linux'ta Chrome için orta tuşla kaydırma |
-| [gnome-pip-konum](https://github.com/gok8lp/gnome-pip-konum) | Chrome resim içinde resim penceresi konumunu hatırlar |
-| [k380s-ubuntu-fn](https://github.com/gok8lp/k380s-ubuntu-fn) | Logitech K380s üst sıra tuşları GNOME/Wayland'de |
 
 </details>
 
