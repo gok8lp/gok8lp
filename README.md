@@ -58,7 +58,7 @@
 | [cybersecurity-lab](https://github.com/gok8lp/cybersecurity-lab) | Güvenlik dersleri ve izole laboratuvar · FastAPI + React |
 | [c-process-tree](https://github.com/gok8lp/c-process-tree) | POSIX `fork` ile süreç ağacı |
 | [java-producer-consumer](https://github.com/gok8lp/java-producer-consumer) | Java thread'leriyle üretici/tüketici |
-| [c-calismalarim](https://github.com/gok8lp/c-calismalarim) · [c-text-shuffler](https://github.com/gok8lp/c-text-shuffler) · [c-password-generator](https://github.com/gok8lp/c-password-generator) | C alıştırmaları |
+| [c-calismalarim](https://github.com/gok8lp/c-calismalarim) | C alıştırmaları |
 | [gok8lp.github.io](https://github.com/gok8lp/gok8lp.github.io) | Kişisel web sitesi |
 
 </details>
