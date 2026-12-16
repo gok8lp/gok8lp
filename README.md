@@ -1,59 +1,39 @@
-<a href="https://gokalpgoksu.com"><img src="assets/banner.svg" alt="Gökalp Göksu" width="100%"></a>
-
-<p>
-  <img src="https://img.shields.io/badge/Linux-1a1a1d?style=flat-square&logo=linux&logoColor=white" alt="Linux">
-  <img src="https://img.shields.io/badge/Docker-1a1a1d?style=flat-square&logo=docker&logoColor=2496ED" alt="Docker">
-  <img src="https://img.shields.io/badge/Kotlin-1a1a1d?style=flat-square&logo=kotlin&logoColor=7F52FF" alt="Kotlin">
-  <img src="https://img.shields.io/badge/Python-1a1a1d?style=flat-square&logo=python&logoColor=3776AB" alt="Python">
-  <img src="https://img.shields.io/badge/C-1a1a1d?style=flat-square&logo=c&logoColor=A8B9CC" alt="C">
-  <img src="https://img.shields.io/badge/PLC_·_otomasyon-1a1a1d?style=flat-square&logo=siemens&logoColor=009999" alt="PLC">
+<p align="left">
+  <samp>{{ Gökalp Göksu | gok8lp }} · electrical engineering student, basketball referee, home server tinkerer 🏀</samp>
 </p>
 
-## Öne çıkanlar · Highlights
+<p align="left">
+  <samp>Building <a href="https://github.com/gok8lp/ai-workspace-kit">ai-workspace-kit</a>: one install gives Claude Code, Codex and Gemini CLI a shared memory, skills and a way to work as a team<br>
+  Its memory engine is <a href="https://github.com/gok8lp/layered-agent-memory">layered-agent-memory</a>: pure Python, zero dependencies, 10 of 10 models passed its CLI exam with no writes to the vault</samp>
+</p>
 
-| | |
-|---|---|
-| [duduk-app](https://github.com/gok8lp/duduk-app) | Ankara basketbol hakemleri için atama, fikstür, puan durumu ve ücret takibi (Android + Python arka uç) |
-| [flugel-hyprland](https://github.com/gok8lp/flugel-hyprland) | Arch + Hyprland masaüstüm: Lua ayarları, sıfırdan 7 Quickshell paneli, Dux yamaları |
-| [home-server](https://github.com/gok8lp/home-server) | Ev sunucumun arındırılmış yapılandırması: 30+ Docker yığını, yedekleme, izleme, kendini onaran servisler |
-| [home-server-android](https://github.com/gok8lp/home-server-android) | Sunucuyu telefondan izleyen ve yöneten Android uygulaması (Kotlin) |
-| [tailscale-cf-proxy](https://github.com/gok8lp/tailscale-cf-proxy) | UDP'yi kapatan okul/şirket ağlarında Tailscale'i Cloudflare Tunnel üzerinden çalıştırır |
-| [agent-crew-skills](https://github.com/gok8lp/agent-crew-skills) | Claude Code, Codex ve Antigravity'yi tek ekip gibi çalıştıran skill, hook ve süreç denetleyicisi |
-| [headset-surround-linux](https://github.com/gok8lp/headset-surround-linux) | Her kulaklık için sanal 7.1 surround ve sinema modu (PipeWire) |
-| [gnome-island](https://github.com/gok8lp/gnome-island) | GNOME Shell 50 için bildirim, medya ve sistem araçlarını tek kapsülde toplayan eklenti |
+<p align="left">
+  <samp>
+    Also made <a href="https://github.com/gok8lp/duduk-app">Düdük</a> (assignments and fees for Ankara basketball referees, Android + Python),
+    <a href="https://github.com/gok8lp/headset-surround-linux">headset-surround-linux</a>,
+    <a href="https://github.com/gok8lp/tailscale-cf-proxy">tailscale-cf-proxy</a>,
+    <a href="https://github.com/gok8lp/gnome-island">gnome-island</a>,
+    <a href="https://github.com/gok8lp/flugel-hyprland">flugel-hyprland</a>,
+    <a href="https://github.com/gok8lp/voyager-izci">voyager-izci</a> and
+    <a href="https://github.com/gok8lp/home-server-android">home-server-android</a>
+  </samp>
+</p>
 
+<p align="left">
+  <samp>
+    My <a href="https://github.com/gok8lp/home-server">home server</a> runs 30+ Docker stacks on 3 LUKS-encrypted disks, a GPU-passthrough Windows VM,
+    Tailscale + Cloudflare Tunnel, nightly backups and self-healing watchers. Most of my tools start as fixes for it.
+  </samp>
+</p>
 
-## Ev sunucusu · Home server
+<p align="left">
+  <samp>Linux · Docker · Python · Kotlin · C · PLC / automation</samp>
+</p>
 
-**Ryzen 5 2600X · 15 GB RAM · GTX 1660 Ti · 3 LUKS şifreli disk**
-
-| | |
-|---|---|
-| **Docker** | 30+ yığın: Nextcloud, Immich, Komga, Kavita, AdGuard, n8n, Uptime Kuma, Netdata, Gotify, code-server… |
-| **Sanal makineler** | GPU passthrough'lu Windows VM (kapanınca GPU sunucuya döner) · Mullvad VPN + geliştirme VM'i |
-| **Ağ** | Tailscale + iki Cloudflare Tunnel · ufw · tüm servisler için tek başlangıç sayfası |
-| **Yedek ve izleme** | Gece yedeği · Docker/disk/SSH izleyicileri · Telegram / Gotify uyarıları |
-
-<details>
-<summary><b>Linux araçları · Linux tools</b></summary>
-<br>
-
-| | |
-|---|---|
-| [desktop-server-toolkit](https://github.com/gok8lp/desktop-server-toolkit) | GNOME entegrasyonları, haber akışı ve bakım araçları |
-| [clipline-linux](https://github.com/gok8lp/clipline-linux) | ClipBoardLine'ın Wayland/Hyprland sürümü |
-
-</details>
-
-<details>
-<summary><b>Okul ve öğrenme projeleri · Learning projects</b></summary>
-<br>
-
-| | |
-|---|---|
-| [cybersecurity-lab](https://github.com/gok8lp/cybersecurity-lab) | Güvenlik dersleri ve izole laboratuvar · FastAPI + React |
-| [gok8lp.github.io](https://github.com/gok8lp/gok8lp.github.io) | Kişisel web sitesi |
-
-</details>
-
-<p align="center"><a href="https://gokalpgoksu.com">gokalpgoksu.com</a></p>
+<p align="left">
+  <samp>
+    <a href="https://gokalpgoksu.com">me</a> .
+    <a href="https://github.com/gok8lp?tab=repositories">repos</a> .
+    <a href="README.tr.md">türkçe</a>
+  </samp>
+</p>
