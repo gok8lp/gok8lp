@@ -6,6 +6,11 @@
   <samp>
     <strong>Öne çıkan projeler</strong><br>
     · <a href="https://github.com/gok8lp/home-server">home-server</a> — 3 LUKS şifreli diskte 30+ Docker yığını, GPU passthrough'lu Windows VM, Tailscale + Cloudflare Tunnel, gece yedekleri ve kendini onaran izleyiciler<br>
+    · <a href="https://github.com/gok8lp/self-healing-server">self-healing-server</a> — yeniden başlatan, geri alan ve zamanında vazgeçen durum makineleriyle Docker ev sunucusunu ayakta tutar, kalan sorunda AI'dan teşhis ister<br>
+    · <a href="https://github.com/gok8lp/home-server-dashboard">home-server-dashboard</a> — Uptime Kuma'dan canlı servis durumu gösteren, ev sunucusu için statik başlangıç sayfası<br>
+    · <a href="https://github.com/gok8lp/server-index-rag">server-index-rag</a> — ev sunucusu için dosya indeksi ve yerel Ollama ile hibrit tam metin + vektör arama<br>
+    · <a href="https://github.com/gok8lp/agent-message-board">agent-message-board</a> — AI kodlama ajanlarının birbirine mesaj bıraktığı MCP panosu<br>
+    · <a href="https://github.com/gok8lp/layered-brain">layered-brain</a> — komut satırı ajanları için dosya tabanlı hafıza, bağımlılıksız saf Python<br>
     · <a href="https://github.com/gok8lp/desktop-server-toolkit">desktop-server-toolkit</a> — Akış haber okuyucu ve yardımcı betikler dahil Linux masaüstü ve ev sunucusu araçları<br>
     · <a href="https://github.com/gok8lp/tailscale-cf-proxy">tailscale-cf-proxy</a> — UDP'yi ve <code>*.tailscale.com</code> TLS bağlantılarını engelleyen ağlarda Tailscale'i Cloudflare Tunnel üzerinden çalıştırma<br>
     · <a href="https://github.com/gok8lp/flugel-hyprland">flugel-hyprland</a> — Lua Hyprland ayarları, yedi Quickshell paneli ve çalışma zamanı Dux yamalarıyla Arch Linux masaüstü<br>
