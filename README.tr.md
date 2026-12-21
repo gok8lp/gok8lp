@@ -1,39 +1,31 @@
 <p align="left">
-  <samp>{{ Gökalp Göksu | gok8lp }} · elektrik-elektronik mühendisliği öğrencisi, basketbol hakemi, ev sunucusu meraklısı 🏀</samp>
-</p>
-
-<p align="left">
-  <samp><a href="https://github.com/gok8lp/ai-workspace-kit">ai-workspace-kit</a> üzerinde çalışıyorum: tek kurulumla Claude Code, Codex ve Gemini CLI'a ortak hafıza, skill'ler ve ekip hâlinde çalışma düzeni verir<br>
-  Hafıza motoru <a href="https://github.com/gok8lp/layered-agent-memory">layered-agent-memory</a>: saf Python, sıfır bağımlılık, CLI sınavını 10 modelin 10'u da kasaya hiçbir şey yazmadan geçti</samp>
+  <samp>{{ Gökalp Göksu | gok8lp }} · Gazi Üni. elektrik-elektronik mühendisliği 3. sınıf öğrencisi, TBF basketbol hakemi, Linux ve ev sunucusu yöneticisi 🏀</samp>
 </p>
 
 <p align="left">
   <samp>
-    Ayrıca: <a href="https://github.com/gok8lp/duduk-app">Düdük</a> (Ankara basketbol hakemleri için atama ve ücret takibi, Android + Python),
-    <a href="https://github.com/gok8lp/headset-surround-linux">headset-surround-linux</a>,
-    <a href="https://github.com/gok8lp/tailscale-cf-proxy">tailscale-cf-proxy</a>,
-    <a href="https://github.com/gok8lp/gnome-island">gnome-island</a>,
-    <a href="https://github.com/gok8lp/flugel-hyprland">flugel-hyprland</a>,
-    <a href="https://github.com/gok8lp/voyager-izci">voyager-izci</a> ve
-    <a href="https://github.com/gok8lp/home-server-android">home-server-android</a>
+    <strong>Öne çıkan projeler</strong><br>
+    · <a href="https://github.com/gok8lp/home-server">home-server</a> — 3 LUKS şifreli diskte 30+ Docker yığını, GPU passthrough'lu Windows VM, Tailscale + Cloudflare Tunnel, gece yedekleri ve kendini onaran izleyiciler<br>
+    · <a href="https://github.com/gok8lp/desktop-server-toolkit">desktop-server-toolkit</a> — Akış haber okuyucu ve yardımcı betikler dahil Linux masaüstü ve ev sunucusu araçları<br>
+    · <a href="https://github.com/gok8lp/tailscale-cf-proxy">tailscale-cf-proxy</a> — UDP'yi ve <code>*.tailscale.com</code> TLS bağlantılarını engelleyen ağlarda Tailscale'i Cloudflare Tunnel üzerinden çalıştırma<br>
+    · <a href="https://github.com/gok8lp/flugel-hyprland">flugel-hyprland</a> — Lua Hyprland ayarları, yedi Quickshell paneli ve çalışma zamanı Dux yamalarıyla Arch Linux masaüstü<br>
+    · <a href="https://github.com/gok8lp/gnome-island">gnome-island</a> — GNOME Shell 50 için canlı etkinlikler, buzlu cam ve sekmeli kontrol kartı sunan Dynamic Island eklentisi<br>
+    · <a href="https://github.com/gok8lp/headset-surround-linux">headset-surround-linux</a> — Linux'ta her kulaklık için tek komutla PipeWire sanal 7.1 surround, Bass Boost ve Sinema modu
   </samp>
 </p>
 
 <p align="left">
-  <samp>
-    <a href="https://github.com/gok8lp/home-server">Ev sunucumda</a> 3 LUKS şifreli diskte 30+ Docker yığını, GPU passthrough'lu bir Windows VM,
-    Tailscale + Cloudflare Tunnel, gece yedekleri ve kendini onaran izleyiciler çalışıyor. Araçlarımın çoğu onun bir sorununu çözmek için doğdu.
-  </samp>
+  <samp>Uygulama kodlarının çoğu AI kodlama ajanlarıyla (Claude Code, Codex, Gemini) üretildi; tasarlayan, test eden ve günlük kullanan benim.</samp>
 </p>
 
 <p align="left">
-  <samp>Linux · Docker · Python · Kotlin · C · PLC / otomasyon</samp>
+  <samp>Linux · Docker · Tailscale · C · MATLAB · AI kodlama ajanları</samp>
 </p>
 
 <p align="left">
   <samp>
-    <a href="https://gokalpgoksu.com">ben</a> .
-    <a href="https://github.com/gok8lp?tab=repositories">repolar</a> .
+    <a href="https://gokalpgoksu.com">ben</a> ·
+    <a href="https://github.com/gok8lp?tab=repositories">repolar</a> ·
     <a href="README.md">english</a>
   </samp>
 </p>

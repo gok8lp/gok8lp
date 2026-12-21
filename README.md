@@ -1,39 +1,31 @@
 <p align="left">
-  <samp>{{ Gökalp Göksu | gok8lp }} · electrical engineering student, basketball referee, home server tinkerer 🏀</samp>
-</p>
-
-<p align="left">
-  <samp>Building <a href="https://github.com/gok8lp/ai-workspace-kit">ai-workspace-kit</a>: one install gives Claude Code, Codex and Gemini CLI a shared memory, skills and a way to work as a team<br>
-  Its memory engine is <a href="https://github.com/gok8lp/layered-agent-memory">layered-agent-memory</a>: pure Python, zero dependencies, 10 of 10 models passed its CLI exam with no writes to the vault</samp>
+  <samp>{{ Gökalp Göksu | gok8lp }} · 3rd-year electrical &amp; electronics engineering student (Gazi University), TBF basketball referee, Linux &amp; homelab tinkerer 🏀</samp>
 </p>
 
 <p align="left">
   <samp>
-    Also made <a href="https://github.com/gok8lp/duduk-app">Düdük</a> (assignments and fees for Ankara basketball referees, Android + Python),
-    <a href="https://github.com/gok8lp/headset-surround-linux">headset-surround-linux</a>,
-    <a href="https://github.com/gok8lp/tailscale-cf-proxy">tailscale-cf-proxy</a>,
-    <a href="https://github.com/gok8lp/gnome-island">gnome-island</a>,
-    <a href="https://github.com/gok8lp/flugel-hyprland">flugel-hyprland</a>,
-    <a href="https://github.com/gok8lp/voyager-izci">voyager-izci</a> and
-    <a href="https://github.com/gok8lp/home-server-android">home-server-android</a>
+    <strong>Featured projects</strong><br>
+    · <a href="https://github.com/gok8lp/home-server">home-server</a> — 30+ Docker stacks on 3 LUKS-encrypted disks, GPU-passthrough Windows VM, Tailscale + Cloudflare Tunnel, nightly backups and self-healing watchers<br>
+    · <a href="https://github.com/gok8lp/desktop-server-toolkit">desktop-server-toolkit</a> — Linux desktop and home-server integrations, including the Akış feed reader and helper scripts<br>
+    · <a href="https://github.com/gok8lp/tailscale-cf-proxy">tailscale-cf-proxy</a> — route Tailscale over Cloudflare Tunnel on networks that block UDP and reset <code>*.tailscale.com</code> TLS<br>
+    · <a href="https://github.com/gok8lp/flugel-hyprland">flugel-hyprland</a> — Arch Linux + Hyprland (Lua) desktop with seven Quickshell panels and runtime Dux patches<br>
+    · <a href="https://github.com/gok8lp/gnome-island">gnome-island</a> — Dynamic Island top bar extension for GNOME Shell 50 with live activities, frosted glass and tabbed controls<br>
+    · <a href="https://github.com/gok8lp/headset-surround-linux">headset-surround-linux</a> — one-command PipeWire virtual 7.1 surround, Bass Boost and Cinema mode for any headset on Linux
   </samp>
 </p>
 
 <p align="left">
-  <samp>
-    My <a href="https://github.com/gok8lp/home-server">home server</a> runs 30+ Docker stacks on 3 LUKS-encrypted disks, a GPU-passthrough Windows VM,
-    Tailscale + Cloudflare Tunnel, nightly backups and self-healing watchers. Most of my tools start as fixes for it.
-  </samp>
+  <samp>Built with AI coding agents (Claude Code, Codex, Gemini); designed, tested and used daily by me.</samp>
 </p>
 
 <p align="left">
-  <samp>Linux · Docker · Python · Kotlin · C · PLC / automation</samp>
+  <samp>Linux · Docker · Tailscale · C · MATLAB · AI coding agents</samp>
 </p>
 
 <p align="left">
   <samp>
-    <a href="https://gokalpgoksu.com">me</a> .
-    <a href="https://github.com/gok8lp?tab=repositories">repos</a> .
+    <a href="https://gokalpgoksu.com">me</a> ·
+    <a href="https://github.com/gok8lp?tab=repositories">repos</a> ·
     <a href="README.tr.md">türkçe</a>
   </samp>
 </p>
